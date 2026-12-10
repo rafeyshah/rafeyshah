@@ -14,7 +14,7 @@
 
 ## Experience
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/experience-light.svg"><img src="assets/experience-dark.svg" alt="Experience: Full-Stack Engineer at LeanoSol (2026–now); Working Student, IT Support & SysAdmin at Refair IT (2024); Software Engineer at Discretelogix (2023–24); Data Science Intern at IPRI (2022); Full-Stack Web Developer Intern (2021). Education: MSc Data Science at FAU (in progress); BS Computer Science. Languages: English (fluent), German (A2)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/experience-light.svg"><img src="assets/experience-dark.svg" alt="Experience: Full-Stack Engineer at LeanoSol (2026–now); Working Student, IT Support & SysAdmin at Refair IT (2024); Software Engineer at Discretelogix (2023–24); Data Science Intern at IPRI (2022); Full-Stack Web Developer Intern (2021). Education: MSc Data Science at FAU (in progress); BS Computer Science. Languages: English (fluent), German (B1)" width="100%"></picture>
 
 <br/>
 
